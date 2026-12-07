@@ -1,9 +1,15 @@
 import { Outlet } from "react-router";
+import { Header } from "../../widgets/Header/Header";
+import { Footer } from "../../widgets/Footer/Footer";
 
 export default function Layout() {
-  return (
-    <main>
-      <Outlet/>
-    </main>
-  )
+    return (
+        <>
+            <Header />
+            <main>
+                <Outlet />
+            </main>
+            <Footer />
+        </>
+    );
 }
